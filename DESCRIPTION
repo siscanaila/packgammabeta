@@ -1,0 +1,19 @@
+Package: Packgamabeta
+Title: Fungsi Distribusi Gamma dan Beta dari Prinsip Dasar
+Version: 1.0.0
+Authors@R: c(
+    person("Sisca", "Naila", email = "23611105@students.uii.ac.id", role = c("aut", "cre")),
+    person("Rezkina", "Kausarani", email = "23611101@students.uii.ac.id", role = "aut"),
+    person("Juan", "Latif", email = "23611003@students.uii.ac.id", role = "aut"),
+    person("Nasywa", "Dafaisya", email = "23611056@students.uii.ac.id", role = "aut")
+  )
+Description: Paket ini menyediakan implementasi fungsi distribusi Gamma dan Beta (PDF, CDF, MLE) dari prinsip dasar di R.
+            Paket ini mencakup fungsionalitas statistik lengkap untuk kedua distribusi, termasuk fungsi kepadatan,
+            fungsi distribusi kumulatif, fungsi kuantil, pembangkitan acak, estimasi kemungkinan maksimum (MLE),
+            serta simulasi Monte Carlo.
+License: GPL-3
+Depends: R (>= 3.5.0)
+Imports: stats
+Encoding: UTF-8
+RoxygenNote: 7.3.2
+
